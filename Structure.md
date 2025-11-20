@@ -10,6 +10,7 @@ Module:
 ## Key Concepts
 ## Keywords
 <br>
+
 |Keywords|Meaning|
 |--------|-------|
 |`name`| definition|
@@ -18,6 +19,7 @@ Module:
 ## Commands in the Cisco OS
 
 <br>
+
 |Commands|Meaning|
 |--------|-------|
 |`name`| definition|
